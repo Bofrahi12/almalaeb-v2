@@ -1,6 +1,6 @@
-/* الملعب V2 — بيانات احتياطية موثقة (الثلاثاء 8 دجنبر 2026)، تُستخدم فقط إذا تعذّر تحميل data/*.json */
+/* الملعب V2 — بيانات احتياطية موثقة (السبت 12 دجنبر 2026)، تُستخدم فقط إذا تعذّر تحميل data/*.json */
 const FALLBACK = {
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "leagues": [
     {
       "id": "premier-league",
@@ -9,8 +9,8 @@ const FALLBACK = {
       "country": "إنجلترا",
       "season": "2026-27",
       "round": "الجولة 14",
-      "next_round": "الجولة 15 — 12–12 دجنبر 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الثلاثاء 8 دجنبر 2026 — الهدافون: ESPN",
+      "next_round": "الجولة 15 — 12–14 دجنبر 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 12 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -305,7 +305,7 @@ const FALLBACK = {
           "goals": 5
         }
       ],
-      "meta": "جدول ترتيب الدوري الإنجليزي الممتاز 2026-27: آرسنال في الصدارة بـ31 نقطة، مانشستر سيتي 27، ليفربول 25 — إيرلينغ هالاند هداف الدوري بـ12 أهداف، مباريات الجولة 15 — 12–12 دجنبر 2026 والنتائج."
+      "meta": "جدول ترتيب الدوري الإنجليزي الممتاز 2026-27: آرسنال في الصدارة بـ31 نقطة، مانشستر سيتي 27، ليفربول 25 — إيرلينغ هالاند هداف الدوري بـ12 أهداف، مباريات الجولة 15 — 12–14 دجنبر 2026 والنتائج."
     },
     {
       "id": "la-liga",
@@ -314,8 +314,8 @@ const FALLBACK = {
       "country": "إسبانيا",
       "season": "2026-27",
       "round": "الجولة 16",
-      "next_round": "الجولة 17 — 9–12 دجنبر 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الثلاثاء 8 دجنبر 2026 — الهدافون: ESPN",
+      "next_round": "الجولة 17 — 12–14 دجنبر 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 12 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -368,17 +368,29 @@ const FALLBACK = {
         {
           "pos": 5,
           "team": "إشبيلية",
-          "p": 15,
+          "p": 16,
           "w": 7,
-          "d": 4,
+          "d": 5,
           "l": 4,
           "gf": 28,
           "ga": 23,
           "gd": 5,
-          "pts": 25
+          "pts": 26
         },
         {
           "pos": 6,
+          "team": "أتلتيك بلباو",
+          "p": 15,
+          "w": 6,
+          "d": 5,
+          "l": 4,
+          "gf": 25,
+          "ga": 16,
+          "gd": 9,
+          "pts": 23
+        },
+        {
+          "pos": 7,
           "team": "ريال سوسيداد",
           "p": 16,
           "w": 7,
@@ -390,7 +402,7 @@ const FALLBACK = {
           "pts": 22
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "فياريال",
           "p": 15,
           "w": 6,
@@ -400,18 +412,6 @@ const FALLBACK = {
           "ga": 20,
           "gd": 4,
           "pts": 21
-        },
-        {
-          "pos": 8,
-          "team": "أتلتيك بلباو",
-          "p": 14,
-          "w": 5,
-          "d": 5,
-          "l": 4,
-          "gf": 20,
-          "ga": 16,
-          "gd": 4,
-          "pts": 20
         },
         {
           "pos": 9,
@@ -464,13 +464,13 @@ const FALLBACK = {
         {
           "pos": 13,
           "team": "رايو فايكانو",
-          "p": 14,
+          "p": 15,
           "w": 5,
           "d": 3,
-          "l": 6,
+          "l": 7,
           "gf": 18,
-          "ga": 23,
-          "gd": -5,
+          "ga": 28,
+          "gd": -10,
           "pts": 18
         },
         {
@@ -536,14 +536,14 @@ const FALLBACK = {
         {
           "pos": 19,
           "team": "إلتشي",
-          "p": 15,
+          "p": 16,
           "w": 2,
-          "d": 5,
+          "d": 6,
           "l": 8,
           "gf": 17,
           "ga": 26,
           "gd": -9,
-          "pts": 11
+          "pts": 12
         },
         {
           "pos": 20,
@@ -610,7 +610,7 @@ const FALLBACK = {
           "goals": 7
         }
       ],
-      "meta": "جدول ترتيب الدوري الإسباني 2026-27: برشلونة في الصدارة بـ45 نقطة، ريال مدريد 37، أتلتيكو مدريد 34 — رافينيا هداف الدوري بـ21 أهداف، مباريات الجولة 17 — 9–12 دجنبر 2026 والنتائج."
+      "meta": "جدول ترتيب الدوري الإسباني 2026-27: برشلونة في الصدارة بـ45 نقطة، ريال مدريد 37، أتلتيكو مدريد 34 — رافينيا هداف الدوري بـ21 أهداف، مباريات الجولة 17 — 12–14 دجنبر 2026 والنتائج."
     },
     {
       "id": "serie-a",
@@ -618,9 +618,9 @@ const FALLBACK = {
       "short": "الكالتشيو",
       "country": "إيطاليا",
       "season": "2026-27",
-      "round": "الجولة 14",
-      "next_round": "الجولة 15 — 11–12 دجنبر 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الثلاثاء 8 دجنبر 2026 — الهدافون: ESPN",
+      "round": "الجولة 15",
+      "next_round": "الجولة 16 — 12–14 دجنبر 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 12 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -685,14 +685,14 @@ const FALLBACK = {
         {
           "pos": 6,
           "team": "فروزينوني",
-          "p": 14,
-          "w": 7,
+          "p": 15,
+          "w": 8,
           "d": 3,
           "l": 4,
-          "gf": 32,
-          "ga": 24,
-          "gd": 8,
-          "pts": 24
+          "gf": 35,
+          "ga": 26,
+          "gd": 9,
+          "pts": 27
         },
         {
           "pos": 7,
@@ -841,13 +841,13 @@ const FALLBACK = {
         {
           "pos": 19,
           "team": "أودينيزي",
-          "p": 14,
+          "p": 15,
           "w": 2,
           "d": 3,
-          "l": 9,
-          "gf": 14,
-          "ga": 30,
-          "gd": -16,
+          "l": 10,
+          "gf": 16,
+          "ga": 33,
+          "gd": -17,
           "pts": 9
         },
         {
@@ -915,7 +915,7 @@ const FALLBACK = {
           "goals": 6
         }
       ],
-      "meta": "جدول ترتيب الدوري الإيطالي 2026-27: لاتسيو في الصدارة بـ36 نقطة، روما 33، إنتر ميلان 33 — دونييل مالين هداف الدوري بـ13 أهداف، مباريات الجولة 15 — 11–12 دجنبر 2026 والنتائج."
+      "meta": "جدول ترتيب الدوري الإيطالي 2026-27: لاتسيو في الصدارة بـ36 نقطة، روما 33، إنتر ميلان 33 — دونييل مالين هداف الدوري بـ13 أهداف، مباريات الجولة 16 — 12–14 دجنبر 2026 والنتائج."
     },
     {
       "id": "bundesliga",
@@ -923,9 +923,9 @@ const FALLBACK = {
       "short": "البوندسليغا",
       "country": "ألمانيا",
       "season": "2026-27",
-      "round": "الجولة 12",
-      "next_round": "الجولة 13 — 11–12 دجنبر 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الثلاثاء 8 دجنبر 2026 — الهدافون: ESPN",
+      "round": "الجولة 13",
+      "next_round": "الجولة 14 — 12–13 دجنبر 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 12 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1050,13 +1050,13 @@ const FALLBACK = {
         {
           "pos": 11,
           "team": "هامبورغ",
-          "p": 12,
+          "p": 13,
           "w": 5,
           "d": 1,
-          "l": 6,
-          "gf": 12,
-          "ga": 25,
-          "gd": -13,
+          "l": 7,
+          "gf": 13,
+          "ga": 28,
+          "gd": -15,
           "pts": 16
         },
         {
@@ -1110,14 +1110,14 @@ const FALLBACK = {
         {
           "pos": 16,
           "team": "شالكه",
-          "p": 12,
-          "w": 1,
+          "p": 13,
+          "w": 2,
           "d": 4,
           "l": 7,
-          "gf": 6,
-          "ga": 20,
-          "gd": -14,
-          "pts": 7
+          "gf": 9,
+          "ga": 21,
+          "gd": -12,
+          "pts": 10
         },
         {
           "pos": 17,
@@ -1196,7 +1196,7 @@ const FALLBACK = {
           "goals": 6
         }
       ],
-      "meta": "جدول ترتيب الدوري الألماني 2026-27: بوروسيا دورتموند في الصدارة بـ27 نقطة، بايرن ميونيخ 26، باير ليفركوزن 25 — باتريك شيك هداف الدوري بـ13 أهداف، مباريات الجولة 13 — 11–12 دجنبر 2026 والنتائج."
+      "meta": "جدول ترتيب الدوري الألماني 2026-27: بوروسيا دورتموند في الصدارة بـ27 نقطة، بايرن ميونيخ 26، باير ليفركوزن 25 — باتريك شيك هداف الدوري بـ13 أهداف، مباريات الجولة 14 — 12–13 دجنبر 2026 والنتائج."
     },
     {
       "id": "ligue-1",
@@ -1204,9 +1204,9 @@ const FALLBACK = {
       "short": "الليغ 1",
       "country": "فرنسا",
       "season": "2026-27",
-      "round": "الجولة 13",
-      "next_round": "الجولة 14 — 11–12 دجنبر 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الثلاثاء 8 دجنبر 2026 — الهدافون: ESPN",
+      "round": "الجولة 14",
+      "next_round": "الجولة 15 — 12–13 دجنبر 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 12 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1330,6 +1330,18 @@ const FALLBACK = {
         },
         {
           "pos": 11,
+          "team": "تولوز",
+          "p": 14,
+          "w": 4,
+          "d": 6,
+          "l": 4,
+          "gf": 20,
+          "ga": 20,
+          "gd": 0,
+          "pts": 18
+        },
+        {
+          "pos": 12,
           "team": "لانس",
           "p": 13,
           "w": 5,
@@ -1338,18 +1350,6 @@ const FALLBACK = {
           "gf": 23,
           "ga": 19,
           "gd": 4,
-          "pts": 17
-        },
-        {
-          "pos": 12,
-          "team": "تولوز",
-          "p": 13,
-          "w": 4,
-          "d": 5,
-          "l": 4,
-          "gf": 19,
-          "ga": 19,
-          "gd": 0,
           "pts": 17
         },
         {
@@ -1379,14 +1379,14 @@ const FALLBACK = {
         {
           "pos": 15,
           "team": "أوكسير",
-          "p": 13,
+          "p": 14,
           "w": 3,
-          "d": 3,
+          "d": 4,
           "l": 7,
-          "gf": 15,
-          "ga": 28,
+          "gf": 16,
+          "ga": 29,
           "gd": -13,
-          "pts": 12
+          "pts": 13
         },
         {
           "pos": 16,
@@ -1477,7 +1477,7 @@ const FALLBACK = {
           "goals": 6
         }
       ],
-      "meta": "جدول ترتيب الدوري الفرنسي 2026-27: باريس سان جيرمان في الصدارة بـ32 نقطة، مارسيليا 24، باريس إف سي 24 — إستيبان لوبول هداف الدوري بـ11 أهداف، مباريات الجولة 14 — 11–12 دجنبر 2026 والنتائج."
+      "meta": "جدول ترتيب الدوري الفرنسي 2026-27: باريس سان جيرمان في الصدارة بـ32 نقطة، مارسيليا 24، باريس إف سي 24 — إستيبان لوبول هداف الدوري بـ11 أهداف، مباريات الجولة 15 — 12–13 دجنبر 2026 والنتائج."
     },
     {
       "id": "botola",
@@ -1741,192 +1741,7 @@ const FALLBACK = {
   ],
   "fixtures": {
     "live": [],
-    "today": [],
-    "tomorrow": [
-      {
-        "id": "rayo-vallecano-athletic-bilbao-2026-12-09",
-        "home": "رايو فايكانو",
-        "away": "أتلتيك بلباو",
-        "league": "la-liga",
-        "league_name": "الدوري الإسباني",
-        "date": "2026-12-09",
-        "source": "ESPN (site.api.espn.com) — 9 دجنبر 2026",
-        "venue": "ملعب فاييكاس، مدريد",
-        "channel": "beIN Sports",
-        "time": "20:00",
-        "status": "scheduled"
-      }
-    ],
-    "upcoming": [
-      {
-        "id": "codm-rcaz-2026-11-27",
-        "home": "النادي المكناسي",
-        "away": "نهضة الزمامرة",
-        "league": "botola",
-        "league_name": "البطولة المغربية",
-        "date": "2026-11-27",
-        "time": "قيد التأكيد",
-        "status": "scheduled",
-        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — الاستئناف 27 نونبر؛ التوقيت الدقيق قيد التأكيد",
-        "venue": "قيد التأكيد",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "usat-mat-2026-11-27",
-        "home": "أمل تيزنيت",
-        "away": "المغرب التطواني",
-        "league": "botola",
-        "league_name": "البطولة المغربية",
-        "date": "2026-11-27",
-        "time": "قيد التأكيد",
-        "status": "scheduled",
-        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — الاستئناف 27 نونبر؛ التوقيت الدقيق قيد التأكيد",
-        "venue": "قيد التأكيد",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "uts-kacm-2026-11-27",
-        "home": "اتحاد تواركة",
-        "away": "الكوكب المراكشي",
-        "league": "botola",
-        "league_name": "البطولة المغربية",
-        "date": "2026-11-27",
-        "time": "قيد التأكيد",
-        "status": "scheduled",
-        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — الاستئناف 27 نونبر؛ التوقيت الدقيق قيد التأكيد",
-        "venue": "قيد التأكيد",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "irt-husa-2026-11-27",
-        "home": "اتحاد طنجة",
-        "away": "حسنية أكادير",
-        "league": "botola",
-        "league_name": "البطولة المغربية",
-        "date": "2026-11-27",
-        "time": "قيد التأكيد",
-        "status": "scheduled",
-        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — الاستئناف 27 نونبر؛ التوقيت الدقيق قيد التأكيد",
-        "venue": "قيد التأكيد",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "wydad-far-2026-11-27",
-        "home": "الوداد الرياضي",
-        "away": "الجيش الملكي",
-        "league": "botola",
-        "league_name": "البطولة المغربية",
-        "date": "2026-11-27",
-        "time": "مؤجلة",
-        "status": "postponed",
-        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — مؤجلة بسبب المشاركات الإفريقية (CAF 27–29 نونبر)",
-        "venue": "قيد التأكيد",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "berkane-fus-2026-11-27",
-        "home": "نهضة بركان",
-        "away": "الفتح الرباطي",
-        "league": "botola",
-        "league_name": "البطولة المغربية",
-        "date": "2026-11-27",
-        "time": "مؤجلة",
-        "status": "postponed",
-        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — مؤجلة بسبب المشاركات الإفريقية (CAF 27–29 نونبر)",
-        "venue": "قيد التأكيد",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "dhj-mas-2026-11-27",
-        "home": "الدفاع الحسني الجديدي",
-        "away": "المغرب الفاسي",
-        "league": "botola",
-        "league_name": "البطولة المغربية",
-        "date": "2026-11-27",
-        "time": "مؤجلة",
-        "status": "postponed",
-        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — مؤجلة بسبب المشاركات الإفريقية (CAF 27–29 نونبر)",
-        "venue": "قيد التأكيد",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "temara-raja-2026-11-27",
-        "home": "وداد تمارة",
-        "away": "الرجاء الرياضي",
-        "league": "botola",
-        "league_name": "البطولة المغربية",
-        "date": "2026-11-27",
-        "time": "مؤجلة",
-        "status": "postponed",
-        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — مؤجلة بسبب المشاركات الإفريقية (CAF 27–29 نونبر)",
-        "venue": "قيد التأكيد",
-        "channel": "Arryadia TNT"
-      },
-      {
-        "id": "rayo-vallecano-athletic-bilbao-2026-12-09",
-        "home": "رايو فايكانو",
-        "away": "أتلتيك بلباو",
-        "league": "la-liga",
-        "league_name": "الدوري الإسباني",
-        "date": "2026-12-09",
-        "source": "ESPN (site.api.espn.com) — 9 دجنبر 2026",
-        "venue": "ملعب فاييكاس، مدريد",
-        "channel": "beIN Sports",
-        "time": "20:00",
-        "status": "scheduled"
-      },
-      {
-        "id": "hamburg-schalke-04-2026-12-11",
-        "home": "هامبورغ",
-        "away": "شالكه",
-        "league": "bundesliga",
-        "league_name": "الدوري الألماني",
-        "date": "2026-12-11",
-        "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026",
-        "venue": "فولكسبارك شتاديون، هامبورغ",
-        "channel": "beIN Sports",
-        "time": "20:30",
-        "status": "scheduled"
-      },
-      {
-        "id": "udinese-frosinone-2026-12-11",
-        "home": "أودينيزي",
-        "away": "فروزينوني",
-        "league": "serie-a",
-        "league_name": "الدوري الإيطالي",
-        "date": "2026-12-11",
-        "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026",
-        "venue": "Stadio Friuli",
-        "channel": "beIN Sports",
-        "time": "20:45",
-        "status": "scheduled"
-      },
-      {
-        "id": "auxerre-toulouse-2026-12-11",
-        "home": "أوكسير",
-        "away": "تولوز",
-        "league": "ligue-1",
-        "league_name": "الدوري الفرنسي",
-        "date": "2026-12-11",
-        "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026",
-        "venue": "ملعب آبي ديشان، أوكسير",
-        "channel": "beIN Sports",
-        "time": "20:45",
-        "status": "scheduled"
-      },
-      {
-        "id": "elche-cf-sevilla-2026-12-11",
-        "home": "إلتشي",
-        "away": "إشبيلية",
-        "league": "la-liga",
-        "league_name": "الدوري الإسباني",
-        "date": "2026-12-11",
-        "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026",
-        "venue": "ملعب مارتينيز فاليرو، إلتشي",
-        "channel": "beIN Sports",
-        "time": "21:00",
-        "status": "scheduled"
-      },
+    "today": [
       {
         "id": "levante-alaves-2026-12-12",
         "home": "ليفانتي",
@@ -2201,7 +2016,1163 @@ const FALLBACK = {
         "status": "scheduled"
       }
     ],
+    "tomorrow": [
+      {
+        "id": "lazio-roma-2026-12-13",
+        "home": "لاتسيو",
+        "away": "روما",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "الملعب الأولمبي، روما",
+        "channel": "beIN Sports",
+        "time": "12:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "atletico-madrid-valencia-2026-12-13",
+        "home": "أتلتيكو مدريد",
+        "away": "فالنسيا",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب ميتروبوليتانو، مدريد",
+        "channel": "beIN Sports",
+        "time": "14:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "arsenal-bournemouth-2026-12-13",
+        "home": "آرسنال",
+        "away": "بورنموث",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب الإمارات، لندن",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "brighton-everton-2026-12-13",
+        "home": "برايتون",
+        "away": "إيفرتون",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب أميكس، برايتون",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "sunderland-nottingham-forest-2026-12-13",
+        "home": "سندرلاند",
+        "away": "نوتينغهام فورست",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب النور، سندرلاند",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "inter-milan-torino-2026-12-13",
+        "home": "إنتر ميلان",
+        "away": "تورينو",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "سان سيرو، ميلانو",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "lorient-lille-2026-12-13",
+        "home": "لوريان",
+        "away": "ليل",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب موستوار، لوريان",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "mainz-freiburg-2026-12-13",
+        "home": "ماينز",
+        "away": "فرايبورغ",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب ميوا، ماينز",
+        "channel": "beIN Sports",
+        "time": "15:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "deportivo-la-coruna-athletic-bilbao-2026-12-13",
+        "home": "ديبورتيفو لاكورونيا",
+        "away": "أتلتيك بلباو",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "Riazor",
+        "channel": "beIN Sports",
+        "time": "16:15",
+        "status": "scheduled"
+      },
+      {
+        "id": "rennes-monaco-2026-12-13",
+        "home": "رين",
+        "away": "موناكو",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "روازون بارك، رين",
+        "channel": "beIN Sports",
+        "time": "17:15",
+        "status": "scheduled"
+      },
+      {
+        "id": "coventry-city-aston-villa-2026-12-13",
+        "home": "كوفنتري سيتي",
+        "away": "أستون فيلا",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "كوفنتري بيلدينغ سوسايتي أرينا، كوفنتري",
+        "channel": "beIN Sports",
+        "time": "17:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "hoffenheim-bayern-munich-2026-12-13",
+        "home": "هوفنهايم",
+        "away": "بايرن ميونيخ",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "بريزيرو أرينا، سينسهايم",
+        "channel": "beIN Sports",
+        "time": "17:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "parma-fiorentina-2026-12-13",
+        "home": "بارما",
+        "away": "فيورنتينا",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب إنيو تارديني، بارما",
+        "channel": "beIN Sports",
+        "time": "18:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "real-sociedad-getafe-2026-12-13",
+        "home": "ريال سوسيداد",
+        "away": "خيتافي",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ريالي أرينا، سان سيباستيان",
+        "channel": "beIN Sports",
+        "time": "18:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "werder-bremen-bayer-leverkusen-2026-12-13",
+        "home": "فيردر بريمن",
+        "away": "باير ليفركوزن",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "فيزر شتاديون، بريمن",
+        "channel": "beIN Sports",
+        "time": "19:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "crystal-palace-manchester-united-2026-12-13",
+        "home": "كريستال بالاس",
+        "away": "مانشستر يونايتد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "سيلهرست بارك، لندن",
+        "channel": "beIN Sports",
+        "time": "20:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "napoli-ac-milan-2026-12-13",
+        "home": "نابولي",
+        "away": "ميلان",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب دييغو أرماندو مارادونا، نابولي",
+        "channel": "beIN Sports",
+        "time": "20:45",
+        "status": "scheduled"
+      },
+      {
+        "id": "lyon-marseille-2026-12-13",
+        "home": "ليون",
+        "away": "مارسيليا",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "Groupama Stadium",
+        "channel": "beIN Sports",
+        "time": "20:45",
+        "status": "scheduled"
+      },
+      {
+        "id": "real-madrid-osasuna-2026-12-13",
+        "home": "ريال مدريد",
+        "away": "أوساسونا",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "سانتياغو برنابيو، مدريد",
+        "channel": "beIN Sports",
+        "time": "21:00",
+        "status": "scheduled"
+      }
+    ],
+    "upcoming": [
+      {
+        "id": "codm-rcaz-2026-11-27",
+        "home": "النادي المكناسي",
+        "away": "نهضة الزمامرة",
+        "league": "botola",
+        "league_name": "البطولة المغربية",
+        "date": "2026-11-27",
+        "time": "قيد التأكيد",
+        "status": "scheduled",
+        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — الاستئناف 27 نونبر؛ التوقيت الدقيق قيد التأكيد",
+        "venue": "قيد التأكيد",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "usat-mat-2026-11-27",
+        "home": "أمل تيزنيت",
+        "away": "المغرب التطواني",
+        "league": "botola",
+        "league_name": "البطولة المغربية",
+        "date": "2026-11-27",
+        "time": "قيد التأكيد",
+        "status": "scheduled",
+        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — الاستئناف 27 نونبر؛ التوقيت الدقيق قيد التأكيد",
+        "venue": "قيد التأكيد",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "uts-kacm-2026-11-27",
+        "home": "اتحاد تواركة",
+        "away": "الكوكب المراكشي",
+        "league": "botola",
+        "league_name": "البطولة المغربية",
+        "date": "2026-11-27",
+        "time": "قيد التأكيد",
+        "status": "scheduled",
+        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — الاستئناف 27 نونبر؛ التوقيت الدقيق قيد التأكيد",
+        "venue": "قيد التأكيد",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "irt-husa-2026-11-27",
+        "home": "اتحاد طنجة",
+        "away": "حسنية أكادير",
+        "league": "botola",
+        "league_name": "البطولة المغربية",
+        "date": "2026-11-27",
+        "time": "قيد التأكيد",
+        "status": "scheduled",
+        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — الاستئناف 27 نونبر؛ التوقيت الدقيق قيد التأكيد",
+        "venue": "قيد التأكيد",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "wydad-far-2026-11-27",
+        "home": "الوداد الرياضي",
+        "away": "الجيش الملكي",
+        "league": "botola",
+        "league_name": "البطولة المغربية",
+        "date": "2026-11-27",
+        "time": "مؤجلة",
+        "status": "postponed",
+        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — مؤجلة بسبب المشاركات الإفريقية (CAF 27–29 نونبر)",
+        "venue": "قيد التأكيد",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "berkane-fus-2026-11-27",
+        "home": "نهضة بركان",
+        "away": "الفتح الرباطي",
+        "league": "botola",
+        "league_name": "البطولة المغربية",
+        "date": "2026-11-27",
+        "time": "مؤجلة",
+        "status": "postponed",
+        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — مؤجلة بسبب المشاركات الإفريقية (CAF 27–29 نونبر)",
+        "venue": "قيد التأكيد",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "dhj-mas-2026-11-27",
+        "home": "الدفاع الحسني الجديدي",
+        "away": "المغرب الفاسي",
+        "league": "botola",
+        "league_name": "البطولة المغربية",
+        "date": "2026-11-27",
+        "time": "مؤجلة",
+        "status": "postponed",
+        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — مؤجلة بسبب المشاركات الإفريقية (CAF 27–29 نونبر)",
+        "venue": "قيد التأكيد",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "temara-raja-2026-11-27",
+        "home": "وداد تمارة",
+        "away": "الرجاء الرياضي",
+        "league": "botola",
+        "league_name": "البطولة المغربية",
+        "date": "2026-11-27",
+        "time": "مؤجلة",
+        "status": "postponed",
+        "source": "LNFP عبر h24info.ma (9 نونبر 2026) — مؤجلة بسبب المشاركات الإفريقية (CAF 27–29 نونبر)",
+        "venue": "قيد التأكيد",
+        "channel": "Arryadia TNT"
+      },
+      {
+        "id": "levante-alaves-2026-12-12",
+        "home": "ليفانتي",
+        "away": "ديبورتيفو ألافيس",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "ملعب سيوتات دي فالنسيا، فالنسيا",
+        "channel": "beIN Sports",
+        "time": "14:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "cagliari-venezia-2026-12-12",
+        "home": "كالياري",
+        "away": "فينيزيا",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "أونيبول دوموس، كالياري",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "borussia-dortmund-augsburg-2026-12-12",
+        "home": "بوروسيا دورتموند",
+        "away": "أوغسبورغ",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "سيغنال إيدونا بارك، دورتموند",
+        "channel": "beIN Sports",
+        "time": "15:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "koln-rb-leipzig-2026-12-12",
+        "home": "كولن",
+        "away": "لايبزيغ",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "ملعب راين إنرجي، كولن",
+        "channel": "beIN Sports",
+        "time": "15:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "paderborn-elversberg-2026-12-12",
+        "home": "بادربورن",
+        "away": "إلفرسبرغ",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "ملعب هوم ديلوكس أرينا، بادربورن",
+        "channel": "beIN Sports",
+        "time": "15:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "stuttgart-union-berlin-2026-12-12",
+        "home": "شتوتغارت",
+        "away": "يونيون برلين",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "إم إتش بي أرينا، شتوتغارت",
+        "channel": "beIN Sports",
+        "time": "15:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "fulham-brentford-2026-12-12",
+        "home": "فولهام",
+        "away": "برينتفورد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "كرافن كوتاج، لندن",
+        "channel": "beIN Sports",
+        "time": "16:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "ipswich-town-newcastle-united-2026-12-12",
+        "home": "إيبسويتش تاون",
+        "away": "نيوكاسل يونايتد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "بورتمان رود، إيبسويتش",
+        "channel": "beIN Sports",
+        "time": "16:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "liverpool-leeds-united-2026-12-12",
+        "home": "ليفربول",
+        "away": "ليدز يونايتد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "أنفيلد، ليفربول",
+        "channel": "beIN Sports",
+        "time": "16:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "villarreal-rayo-vallecano-2026-12-12",
+        "home": "فياريال",
+        "away": "رايو فايكانو",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "ملعب لا سيراميكا، فياريال",
+        "channel": "beIN Sports",
+        "time": "16:15",
+        "status": "scheduled"
+      },
+      {
+        "id": "psg-paris-fc-2026-12-12",
+        "home": "باريس سان جيرمان",
+        "away": "باريس إف سي",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "حديقة الأمراء، باريس",
+        "channel": "beIN Sports",
+        "time": "17:15",
+        "status": "scheduled"
+      },
+      {
+        "id": "lecce-sassuolo-2026-12-12",
+        "home": "ليتشي",
+        "away": "ساسولو",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "Via Del Mare",
+        "channel": "beIN Sports",
+        "time": "18:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "manchester-city-chelsea-2026-12-12",
+        "home": "مانشستر سيتي",
+        "away": "تشيلسي",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "ملعب الاتحاد، مانشستر",
+        "channel": "beIN Sports",
+        "time": "18:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "malaga-barcelona-2026-12-12",
+        "home": "ملقا",
+        "away": "برشلونة",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "لا روزاليدا، مالقا",
+        "channel": "beIN Sports",
+        "time": "18:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "borussia-monchengladbach-eintracht-frankfurt-2026-12-12",
+        "home": "بوروسيا مونشنغلادباخ",
+        "away": "آينتراخت فرانكفورت",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "بوروسيا بارك، مونشنغلادباخ",
+        "channel": "beIN Sports",
+        "time": "18:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "como-bologna-2026-12-12",
+        "home": "كومو",
+        "away": "بولونيا",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "ملعب جوزيبي سينيغاليا، كومو",
+        "channel": "beIN Sports",
+        "time": "20:45",
+        "status": "scheduled"
+      },
+      {
+        "id": "angers-strasbourg-2026-12-12",
+        "home": "أنجيه",
+        "away": "ستراسبورغ",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "ملعب ريمون كوبا، أنجيه",
+        "channel": "beIN Sports",
+        "time": "20:45",
+        "status": "scheduled"
+      },
+      {
+        "id": "brest-troyes-2026-12-12",
+        "home": "بريست",
+        "away": "تروا",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "ملعب فرانسيس لو بليه، بريست",
+        "channel": "beIN Sports",
+        "time": "20:45",
+        "status": "scheduled"
+      },
+      {
+        "id": "le-havre-le-mans-2026-12-12",
+        "home": "لوهافر",
+        "away": "لومان",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "ملعب أوسيان، لوهافر",
+        "channel": "beIN Sports",
+        "time": "20:45",
+        "status": "scheduled"
+      },
+      {
+        "id": "nice-lens-2026-12-12",
+        "home": "نيس",
+        "away": "لانس",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "أليانز ريفييرا، نيس",
+        "channel": "beIN Sports",
+        "time": "20:45",
+        "status": "scheduled"
+      },
+      {
+        "id": "real-betis-racing-santander-2026-12-12",
+        "home": "ريال بيتيس",
+        "away": "راسينغ سانتاندير",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-12",
+        "source": "ESPN (site.api.espn.com) — 12 دجنبر 2026",
+        "venue": "Estadio La Cartuja",
+        "channel": "beIN Sports",
+        "time": "21:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "lazio-roma-2026-12-13",
+        "home": "لاتسيو",
+        "away": "روما",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "الملعب الأولمبي، روما",
+        "channel": "beIN Sports",
+        "time": "12:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "atletico-madrid-valencia-2026-12-13",
+        "home": "أتلتيكو مدريد",
+        "away": "فالنسيا",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب ميتروبوليتانو، مدريد",
+        "channel": "beIN Sports",
+        "time": "14:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "arsenal-bournemouth-2026-12-13",
+        "home": "آرسنال",
+        "away": "بورنموث",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب الإمارات، لندن",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "brighton-everton-2026-12-13",
+        "home": "برايتون",
+        "away": "إيفرتون",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب أميكس، برايتون",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "sunderland-nottingham-forest-2026-12-13",
+        "home": "سندرلاند",
+        "away": "نوتينغهام فورست",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب النور، سندرلاند",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "inter-milan-torino-2026-12-13",
+        "home": "إنتر ميلان",
+        "away": "تورينو",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "سان سيرو، ميلانو",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "lorient-lille-2026-12-13",
+        "home": "لوريان",
+        "away": "ليل",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب موستوار، لوريان",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "mainz-freiburg-2026-12-13",
+        "home": "ماينز",
+        "away": "فرايبورغ",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب ميوا، ماينز",
+        "channel": "beIN Sports",
+        "time": "15:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "deportivo-la-coruna-athletic-bilbao-2026-12-13",
+        "home": "ديبورتيفو لاكورونيا",
+        "away": "أتلتيك بلباو",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "Riazor",
+        "channel": "beIN Sports",
+        "time": "16:15",
+        "status": "scheduled"
+      },
+      {
+        "id": "rennes-monaco-2026-12-13",
+        "home": "رين",
+        "away": "موناكو",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "روازون بارك، رين",
+        "channel": "beIN Sports",
+        "time": "17:15",
+        "status": "scheduled"
+      },
+      {
+        "id": "coventry-city-aston-villa-2026-12-13",
+        "home": "كوفنتري سيتي",
+        "away": "أستون فيلا",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "كوفنتري بيلدينغ سوسايتي أرينا، كوفنتري",
+        "channel": "beIN Sports",
+        "time": "17:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "hoffenheim-bayern-munich-2026-12-13",
+        "home": "هوفنهايم",
+        "away": "بايرن ميونيخ",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "بريزيرو أرينا، سينسهايم",
+        "channel": "beIN Sports",
+        "time": "17:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "parma-fiorentina-2026-12-13",
+        "home": "بارما",
+        "away": "فيورنتينا",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب إنيو تارديني، بارما",
+        "channel": "beIN Sports",
+        "time": "18:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "real-sociedad-getafe-2026-12-13",
+        "home": "ريال سوسيداد",
+        "away": "خيتافي",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ريالي أرينا، سان سيباستيان",
+        "channel": "beIN Sports",
+        "time": "18:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "werder-bremen-bayer-leverkusen-2026-12-13",
+        "home": "فيردر بريمن",
+        "away": "باير ليفركوزن",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "فيزر شتاديون، بريمن",
+        "channel": "beIN Sports",
+        "time": "19:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "crystal-palace-manchester-united-2026-12-13",
+        "home": "كريستال بالاس",
+        "away": "مانشستر يونايتد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "سيلهرست بارك، لندن",
+        "channel": "beIN Sports",
+        "time": "20:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "napoli-ac-milan-2026-12-13",
+        "home": "نابولي",
+        "away": "ميلان",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "ملعب دييغو أرماندو مارادونا، نابولي",
+        "channel": "beIN Sports",
+        "time": "20:45",
+        "status": "scheduled"
+      },
+      {
+        "id": "lyon-marseille-2026-12-13",
+        "home": "ليون",
+        "away": "مارسيليا",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "Groupama Stadium",
+        "channel": "beIN Sports",
+        "time": "20:45",
+        "status": "scheduled"
+      },
+      {
+        "id": "real-madrid-osasuna-2026-12-13",
+        "home": "ريال مدريد",
+        "away": "أوساسونا",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-13",
+        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
+        "venue": "سانتياغو برنابيو، مدريد",
+        "channel": "beIN Sports",
+        "time": "21:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "atalanta-genoa-2026-12-14",
+        "home": "أتالانتا",
+        "away": "جنوى",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-14",
+        "source": "ESPN (site.api.espn.com) — 14 دجنبر 2026",
+        "venue": "ملعب نيو بالانس أرينا، لايبزيغ",
+        "channel": "beIN Sports",
+        "time": "18:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "juventus-monza-2026-12-14",
+        "home": "يوفنتوس",
+        "away": "مونزا",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-14",
+        "source": "ESPN (site.api.espn.com) — 14 دجنبر 2026",
+        "venue": "أليانز ستاديوم، تورينو",
+        "channel": "beIN Sports",
+        "time": "20:45",
+        "status": "scheduled"
+      },
+      {
+        "id": "hull-city-tottenham-hotspur-2026-12-14",
+        "home": "هال سيتي",
+        "away": "توتنهام",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-14",
+        "source": "ESPN (site.api.espn.com) — 14 دجنبر 2026",
+        "venue": "ملعب MKM، هال",
+        "channel": "beIN Sports",
+        "time": "21:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "espanyol-celta-vigo-2026-12-14",
+        "home": "إسبانيول",
+        "away": "سيلتا فيغو",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-14",
+        "source": "ESPN (site.api.espn.com) — 14 دجنبر 2026",
+        "venue": "ملعب آر سي دي إي، برشلونة",
+        "channel": "beIN Sports",
+        "time": "21:00",
+        "status": "scheduled"
+      }
+    ],
     "results": [
+      {
+        "id": "elche-cf-sevilla-2026-12-11",
+        "home": "إلتشي",
+        "away": "إشبيلية",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-11",
+        "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026",
+        "venue": "ملعب مارتينيز فاليرو، إلتشي",
+        "channel": "beIN Sports",
+        "home_goals": 0,
+        "away_goals": 0,
+        "status": "finished",
+        "stats": {
+          "possession_home": 61,
+          "shots_home": 14,
+          "shots_on_target_home": 2,
+          "corners_home": 6,
+          "possession_away": 38,
+          "shots_away": 9,
+          "shots_on_target_away": 3,
+          "corners_away": 1,
+          "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026"
+        }
+      },
+      {
+        "id": "udinese-frosinone-2026-12-11",
+        "home": "أودينيزي",
+        "away": "فروزينوني",
+        "league": "serie-a",
+        "league_name": "الدوري الإيطالي",
+        "date": "2026-12-11",
+        "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026",
+        "venue": "Stadio Friuli",
+        "channel": "beIN Sports",
+        "home_goals": 2,
+        "away_goals": 3,
+        "status": "finished",
+        "stats": {
+          "possession_home": 53,
+          "shots_home": 19,
+          "shots_on_target_home": 5,
+          "corners_home": 6,
+          "possession_away": 46,
+          "shots_away": 19,
+          "shots_on_target_away": 11,
+          "corners_away": 6,
+          "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026"
+        },
+        "events": [
+          {
+            "minute": "3",
+            "team": "فروزينوني",
+            "player": "Farès Ghedjemis",
+            "type": "هدف"
+          },
+          {
+            "minute": "10",
+            "team": "فروزينوني",
+            "player": "Romano Schmid",
+            "type": "هدف"
+          },
+          {
+            "minute": "32",
+            "team": "أودينيزي",
+            "player": "James Abankwah",
+            "type": "هدف"
+          },
+          {
+            "minute": "75",
+            "team": "أودينيزي",
+            "player": "Nicolò Zaniolo",
+            "type": "هدف"
+          },
+          {
+            "minute": "90+3",
+            "team": "فروزينوني",
+            "player": "Ilario Monterisi",
+            "type": "هدف"
+          }
+        ]
+      },
+      {
+        "id": "hamburg-schalke-04-2026-12-11",
+        "home": "هامبورغ",
+        "away": "شالكه",
+        "league": "bundesliga",
+        "league_name": "الدوري الألماني",
+        "date": "2026-12-11",
+        "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026",
+        "venue": "فولكسبارك شتاديون، هامبورغ",
+        "channel": "beIN Sports",
+        "home_goals": 1,
+        "away_goals": 3,
+        "status": "finished",
+        "stats": {
+          "possession_home": 64,
+          "shots_home": 15,
+          "shots_on_target_home": 7,
+          "corners_home": 7,
+          "possession_away": 35,
+          "shots_away": 8,
+          "shots_on_target_away": 3,
+          "corners_away": 1,
+          "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026"
+        },
+        "events": [
+          {
+            "minute": "10",
+            "team": "شالكه",
+            "player": "Kenan Karaman",
+            "type": "هدف"
+          },
+          {
+            "minute": "11",
+            "team": "شالكه",
+            "player": "Moussa Sylla",
+            "type": "هدف"
+          },
+          {
+            "minute": "45+4",
+            "team": "شالكه",
+            "player": "Hwang Hee-Chan",
+            "type": "هدف"
+          },
+          {
+            "minute": "83",
+            "team": "هامبورغ",
+            "player": "Sebastiaan Bornauw",
+            "type": "هدف"
+          }
+        ]
+      },
+      {
+        "id": "auxerre-toulouse-2026-12-11",
+        "home": "أوكسير",
+        "away": "تولوز",
+        "league": "ligue-1",
+        "league_name": "الدوري الفرنسي",
+        "date": "2026-12-11",
+        "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026",
+        "venue": "ملعب آبي ديشان، أوكسير",
+        "channel": "beIN Sports",
+        "home_goals": 1,
+        "away_goals": 1,
+        "status": "finished",
+        "stats": {
+          "possession_home": 45,
+          "shots_home": 10,
+          "shots_on_target_home": 3,
+          "corners_home": 4,
+          "possession_away": 54,
+          "shots_away": 16,
+          "shots_on_target_away": 5,
+          "corners_away": 8,
+          "source": "ESPN (site.api.espn.com) — 11 دجنبر 2026"
+        },
+        "events": [
+          {
+            "minute": "49",
+            "team": "تولوز",
+            "player": "Ismail Diallo",
+            "type": "هدف"
+          },
+          {
+            "minute": "79",
+            "team": "أوكسير",
+            "player": "Christ Tapé",
+            "type": "هدف"
+          }
+        ]
+      },
+      {
+        "id": "rayo-vallecano-athletic-bilbao-2026-12-09",
+        "home": "رايو فايكانو",
+        "away": "أتلتيك بلباو",
+        "league": "la-liga",
+        "league_name": "الدوري الإسباني",
+        "date": "2026-12-09",
+        "source": "ESPN (site.api.espn.com) — 9 دجنبر 2026",
+        "venue": "ملعب فاييكاس، مدريد",
+        "channel": "beIN Sports",
+        "home_goals": 0,
+        "away_goals": 5,
+        "status": "finished",
+        "stats": {
+          "possession_home": 49,
+          "shots_home": 15,
+          "shots_on_target_home": 6,
+          "corners_home": 3,
+          "possession_away": 50,
+          "shots_away": 9,
+          "shots_on_target_away": 6,
+          "corners_away": 7,
+          "source": "ESPN (site.api.espn.com) — 9 دجنبر 2026"
+        },
+        "events": [
+          {
+            "minute": "37",
+            "team": "أتلتيك بلباو",
+            "player": "Beñat Gerenabarrena",
+            "type": "هدف"
+          },
+          {
+            "minute": "45+2",
+            "team": "أتلتيك بلباو",
+            "player": "Oihan Sancet",
+            "type": "هدف"
+          },
+          {
+            "minute": "64",
+            "team": "أتلتيك بلباو",
+            "player": "Iñigo Ruiz de Galarreta",
+            "type": "هدف"
+          },
+          {
+            "minute": "73",
+            "team": "أتلتيك بلباو",
+            "player": "Aymeric Laporte",
+            "type": "هدف"
+          },
+          {
+            "minute": "90+2",
+            "team": "أتلتيك بلباو",
+            "player": "Álex Berenguer",
+            "type": "هدف"
+          }
+        ]
+      },
       {
         "id": "sevilla-malaga-2026-12-07",
         "home": "إشبيلية",
@@ -4673,225 +5644,6 @@ const FALLBACK = {
             "minute": "75",
             "team": "أستون فيلا",
             "player": "Brian Madjo",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "brentford-arsenal-2026-12-02",
-        "home": "برينتفورد",
-        "away": "آرسنال",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-02",
-        "source": "ESPN (site.api.espn.com) — 2 دجنبر 2026",
-        "venue": "ملعب جيتك كوميونيتي، لندن",
-        "channel": "beIN Sports",
-        "home_goals": 1,
-        "away_goals": 1,
-        "status": "finished",
-        "stats": {
-          "possession_home": 50,
-          "shots_home": 13,
-          "shots_on_target_home": 4,
-          "corners_home": 3,
-          "possession_away": 50,
-          "shots_away": 17,
-          "shots_on_target_away": 6,
-          "corners_away": 3,
-          "source": "ESPN (site.api.espn.com) — 2 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "29",
-            "team": "آرسنال",
-            "player": "Eberechi Eze",
-            "type": "هدف"
-          },
-          {
-            "minute": "88",
-            "team": "برينتفورد",
-            "player": "Dango Ouattara",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "newcastle-united-manchester-united-2026-12-02",
-        "home": "نيوكاسل يونايتد",
-        "away": "مانشستر يونايتد",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-02",
-        "source": "ESPN (site.api.espn.com) — 2 دجنبر 2026",
-        "venue": "سانت جيمس بارك، نيوكاسل",
-        "channel": "beIN Sports",
-        "home_goals": 2,
-        "away_goals": 1,
-        "status": "finished",
-        "stats": {
-          "possession_home": 40,
-          "shots_home": 12,
-          "shots_on_target_home": 5,
-          "corners_home": 4,
-          "possession_away": 59,
-          "shots_away": 13,
-          "shots_on_target_away": 3,
-          "corners_away": 3,
-          "source": "ESPN (site.api.espn.com) — 2 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "30",
-            "team": "نيوكاسل يونايتد",
-            "player": "Harvey Barnes",
-            "type": "هدف"
-          },
-          {
-            "minute": "85",
-            "team": "نيوكاسل يونايتد",
-            "player": "Harvey Barnes",
-            "type": "هدف"
-          },
-          {
-            "minute": "88",
-            "team": "مانشستر يونايتد",
-            "player": "Luke Shaw",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "real-sociedad-real-madrid-2026-12-02",
-        "home": "ريال سوسيداد",
-        "away": "ريال مدريد",
-        "league": "la-liga",
-        "league_name": "الدوري الإسباني",
-        "date": "2026-12-02",
-        "source": "ESPN (site.api.espn.com) — 2 دجنبر 2026",
-        "venue": "ريالي أرينا، سان سيباستيان",
-        "channel": "beIN Sports",
-        "home_goals": 0,
-        "away_goals": 4,
-        "status": "finished",
-        "stats": {
-          "possession_home": 43,
-          "shots_home": 8,
-          "shots_on_target_home": 3,
-          "corners_home": 4,
-          "possession_away": 56,
-          "shots_away": 16,
-          "shots_on_target_away": 9,
-          "corners_away": 12,
-          "source": "ESPN (site.api.espn.com) — 2 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "51",
-            "team": "ريال مدريد",
-            "player": "Eduardo Camavinga",
-            "type": "هدف"
-          },
-          {
-            "minute": "65",
-            "team": "ريال مدريد",
-            "player": "Antonio Rüdiger",
-            "type": "هدف"
-          },
-          {
-            "minute": "71",
-            "team": "ريال مدريد",
-            "player": "أردا غولر",
-            "type": "هدف"
-          },
-          {
-            "minute": "76",
-            "team": "ريال مدريد",
-            "player": "Vinícius Júnior",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "barcelona-atletico-madrid-2026-12-02",
-        "home": "برشلونة",
-        "away": "أتلتيكو مدريد",
-        "league": "la-liga",
-        "league_name": "الدوري الإسباني",
-        "date": "2026-12-02",
-        "source": "ESPN (site.api.espn.com) — 2 دجنبر 2026",
-        "venue": "كامب نو، برشلونة",
-        "channel": "beIN Sports",
-        "home_goals": 2,
-        "away_goals": 1,
-        "status": "finished",
-        "stats": {
-          "possession_home": 56,
-          "shots_home": 13,
-          "shots_on_target_home": 7,
-          "corners_home": 5,
-          "possession_away": 43,
-          "shots_away": 10,
-          "shots_on_target_away": 5,
-          "corners_away": 7,
-          "source": "ESPN (site.api.espn.com) — 2 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "27",
-            "team": "برشلونة",
-            "player": "رافينيا",
-            "type": "هدف"
-          },
-          {
-            "minute": "50",
-            "team": "برشلونة",
-            "player": "لامين يامال",
-            "type": "هدف"
-          },
-          {
-            "minute": "88",
-            "team": "أتلتيكو مدريد",
-            "player": "Jonathan David",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "coventry-city-ipswich-town-2026-12-01",
-        "home": "كوفنتري سيتي",
-        "away": "إيبسويتش تاون",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-01",
-        "source": "ESPN (site.api.espn.com) — 1 دجنبر 2026",
-        "venue": "كوفنتري بيلدينغ سوسايتي أرينا، كوفنتري",
-        "channel": "beIN Sports",
-        "home_goals": 2,
-        "away_goals": 0,
-        "status": "finished",
-        "stats": {
-          "possession_home": 46,
-          "shots_home": 21,
-          "shots_on_target_home": 8,
-          "corners_home": 4,
-          "possession_away": 53,
-          "shots_away": 13,
-          "shots_on_target_away": 2,
-          "corners_away": 7,
-          "source": "ESPN (site.api.espn.com) — 1 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "42",
-            "team": "كوفنتري سيتي",
-            "player": "Brandon Thomas-Asante",
-            "type": "هدف"
-          },
-          {
-            "minute": "88",
-            "team": "كوفنتري سيتي",
-            "player": "Brandon Thomas-Asante",
             "type": "هدف"
           }
         ]
