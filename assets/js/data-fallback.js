@@ -1,6 +1,6 @@
-/* الملعب V2 — بيانات احتياطية موثقة (الخميس 24 دجنبر 2026)، تُستخدم فقط إذا تعذّر تحميل data/*.json */
+/* الملعب V2 — بيانات احتياطية موثقة (السبت 26 دجنبر 2026)، تُستخدم فقط إذا تعذّر تحميل data/*.json */
 const FALLBACK = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "leagues": [
     {
       "id": "premier-league",
@@ -9,8 +9,8 @@ const FALLBACK = {
       "country": "إنجلترا",
       "season": "2026-27",
       "round": "الجولة 16",
-      "next_round": "الجولة 17 — 26–27 دجنبر 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الخميس 24 دجنبر 2026 — الهدافون: ESPN",
+      "next_round": "الجولة 17 — 26–30 دجنبر 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -305,7 +305,7 @@ const FALLBACK = {
           "goals": 6
         }
       ],
-      "meta": "جدول ترتيب الدوري الإنجليزي الممتاز 2026-27: آرسنال في الصدارة بـ37 نقطة، مانشستر سيتي 31، برايتون 30 — إيرلينغ هالاند هداف الدوري بـ15 أهداف، مباريات الجولة 17 — 26–27 دجنبر 2026 والنتائج."
+      "meta": "جدول ترتيب الدوري الإنجليزي الممتاز 2026-27: آرسنال في الصدارة بـ37 نقطة، مانشستر سيتي 31، برايتون 30 — إيرلينغ هالاند هداف الدوري بـ15 أهداف، مباريات الجولة 17 — 26–30 دجنبر 2026 والنتائج."
     },
     {
       "id": "la-liga",
@@ -315,7 +315,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "الجولة 18",
       "next_round": "الجولة 19 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الخميس 24 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -620,7 +620,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "الجولة 16",
       "next_round": "الجولة 17 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الخميس 24 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -925,7 +925,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "الجولة 14",
       "next_round": "الجولة 15 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الخميس 24 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1206,7 +1206,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "الجولة 14",
       "next_round": "الجولة 15 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الخميس 24 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1741,8 +1741,140 @@ const FALLBACK = {
   ],
   "fixtures": {
     "live": [],
-    "today": [],
-    "tomorrow": [],
+    "today": [
+      {
+        "id": "aston-villa-leeds-united-2026-12-26",
+        "home": "أستون فيلا",
+        "away": "ليدز يونايتد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "فيلا بارك، برمنغهام",
+        "channel": "beIN Sports",
+        "time": "13:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "everton-sunderland-2026-12-26",
+        "home": "إيفرتون",
+        "away": "سندرلاند",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "ملعب هيل ديكنسون، ليفربول",
+        "channel": "beIN Sports",
+        "time": "16:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "fulham-brighton-2026-12-26",
+        "home": "فولهام",
+        "away": "برايتون",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "كرافن كوتاج، لندن",
+        "channel": "beIN Sports",
+        "time": "16:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "ipswich-town-brentford-2026-12-26",
+        "home": "إيبسويتش تاون",
+        "away": "برينتفورد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "بورتمان رود، إيبسويتش",
+        "channel": "beIN Sports",
+        "time": "16:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "tottenham-hotspur-bournemouth-2026-12-26",
+        "home": "توتنهام",
+        "away": "بورنموث",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "ملعب توتنهام هوتسبير، لندن",
+        "channel": "beIN Sports",
+        "time": "16:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "hull-city-liverpool-2026-12-26",
+        "home": "هال سيتي",
+        "away": "ليفربول",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "ملعب MKM، هال",
+        "channel": "beIN Sports",
+        "time": "18:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "newcastle-united-manchester-city-2026-12-26",
+        "home": "نيوكاسل يونايتد",
+        "away": "مانشستر سيتي",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "سانت جيمس بارك، نيوكاسل",
+        "channel": "beIN Sports",
+        "time": "21:00",
+        "status": "scheduled"
+      }
+    ],
+    "tomorrow": [
+      {
+        "id": "coventry-city-chelsea-2026-12-27",
+        "home": "كوفنتري سيتي",
+        "away": "تشيلسي",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-27",
+        "source": "ESPN (site.api.espn.com) — 27 دجنبر 2026",
+        "venue": "كوفنتري بيلدينغ سوسايتي أرينا، كوفنتري",
+        "channel": "beIN Sports",
+        "time": "15:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "manchester-united-nottingham-forest-2026-12-27",
+        "home": "مانشستر يونايتد",
+        "away": "نوتينغهام فورست",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-27",
+        "source": "ESPN (site.api.espn.com) — 27 دجنبر 2026",
+        "venue": "أولد ترافورد، مانشستر",
+        "channel": "beIN Sports",
+        "time": "17:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "crystal-palace-arsenal-2026-12-27",
+        "home": "كريستال بالاس",
+        "away": "آرسنال",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-27",
+        "source": "ESPN (site.api.espn.com) — 27 دجنبر 2026",
+        "venue": "سيلهرست بارك، لندن",
+        "channel": "beIN Sports",
+        "time": "20:00",
+        "status": "scheduled"
+      }
+    ],
     "upcoming": [
       {
         "id": "codm-rcaz-2026-11-27",
@@ -1976,6 +2108,136 @@ const FALLBACK = {
         "venue": "سيلهرست بارك، لندن",
         "channel": "beIN Sports",
         "time": "20:00",
+        "status": "scheduled"
+      },
+      {
+        "id": "hull-city-leeds-united-2026-12-29",
+        "home": "هال سيتي",
+        "away": "ليدز يونايتد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-29",
+        "source": "ESPN (site.api.espn.com) — 29 دجنبر 2026",
+        "venue": "ملعب MKM، هال",
+        "channel": "beIN Sports",
+        "time": "20:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "tottenham-hotspur-brighton-2026-12-29",
+        "home": "توتنهام",
+        "away": "برايتون",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-29",
+        "source": "ESPN (site.api.espn.com) — 29 دجنبر 2026",
+        "venue": "ملعب توتنهام هوتسبير، لندن",
+        "channel": "beIN Sports",
+        "time": "20:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "everton-manchester-city-2026-12-29",
+        "home": "إيفرتون",
+        "away": "مانشستر سيتي",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-29",
+        "source": "ESPN (site.api.espn.com) — 29 دجنبر 2026",
+        "venue": "ملعب هيل ديكنسون، ليفربول",
+        "channel": "beIN Sports",
+        "time": "21:15",
+        "status": "scheduled"
+      },
+      {
+        "id": "coventry-city-brentford-2026-12-30",
+        "home": "كوفنتري سيتي",
+        "away": "برينتفورد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 دجنبر 2026",
+        "venue": "كوفنتري بيلدينغ سوسايتي أرينا، كوفنتري",
+        "channel": "beIN Sports",
+        "time": "20:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "crystal-palace-bournemouth-2026-12-30",
+        "home": "كريستال بالاس",
+        "away": "بورنموث",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 دجنبر 2026",
+        "venue": "سيلهرست بارك، لندن",
+        "channel": "beIN Sports",
+        "time": "20:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "fulham-arsenal-2026-12-30",
+        "home": "فولهام",
+        "away": "آرسنال",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 دجنبر 2026",
+        "venue": "كرافن كوتاج، لندن",
+        "channel": "beIN Sports",
+        "time": "20:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "manchester-united-sunderland-2026-12-30",
+        "home": "مانشستر يونايتد",
+        "away": "سندرلاند",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 دجنبر 2026",
+        "venue": "أولد ترافورد، مانشستر",
+        "channel": "beIN Sports",
+        "time": "20:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "newcastle-united-nottingham-forest-2026-12-30",
+        "home": "نيوكاسل يونايتد",
+        "away": "نوتينغهام فورست",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 دجنبر 2026",
+        "venue": "سانت جيمس بارك، نيوكاسل",
+        "channel": "beIN Sports",
+        "time": "20:30",
+        "status": "scheduled"
+      },
+      {
+        "id": "aston-villa-liverpool-2026-12-30",
+        "home": "أستون فيلا",
+        "away": "ليفربول",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 دجنبر 2026",
+        "venue": "فيلا بارك، برمنغهام",
+        "channel": "beIN Sports",
+        "time": "21:15",
+        "status": "scheduled"
+      },
+      {
+        "id": "ipswich-town-chelsea-2026-12-30",
+        "home": "إيبسويتش تاون",
+        "away": "تشيلسي",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-30",
+        "source": "ESPN (site.api.espn.com) — 30 دجنبر 2026",
+        "venue": "بورتمان رود، إيبسويتش",
+        "channel": "beIN Sports",
+        "time": "21:15",
         "status": "scheduled"
       }
     ],
