@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "leagues": [
     {
       "id": "premier-league",
@@ -7,9 +7,9 @@
       "short": "البريميرليغ",
       "country": "إنجلترا",
       "season": "2026-27",
-      "round": "الجولة 16",
-      "next_round": "الجولة 17 — 26–30 دجنبر 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
+      "round": "الجولة 17",
+      "next_round": "الجولة 18 — 27–30 دجنبر 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الأحد 27 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -28,105 +28,105 @@
           "pos": 2,
           "team": "مانشستر سيتي",
           "team_en": "Manchester City",
-          "p": 16,
-          "w": 9,
+          "p": 17,
+          "w": 10,
           "d": 4,
           "l": 3,
-          "gf": 32,
-          "ga": 21,
-          "gd": 11,
-          "pts": 31
+          "gf": 34,
+          "ga": 22,
+          "gd": 12,
+          "pts": 34
         },
         {
           "pos": 3,
           "team": "برايتون",
           "team_en": "Brighton & Hove Albion",
-          "p": 16,
-          "w": 9,
+          "p": 17,
+          "w": 10,
           "d": 3,
           "l": 4,
-          "gf": 32,
+          "gf": 36,
           "ga": 11,
-          "gd": 21,
-          "pts": 30
+          "gd": 25,
+          "pts": 33
         },
         {
           "pos": 4,
           "team": "ليفربول",
           "team_en": "Liverpool",
-          "p": 16,
+          "p": 17,
           "w": 8,
-          "d": 5,
+          "d": 6,
           "l": 3,
-          "gf": 23,
-          "ga": 16,
+          "gf": 24,
+          "ga": 17,
           "gd": 7,
-          "pts": 29
+          "pts": 30
         },
         {
           "pos": 5,
-          "team": "ليدز يونايتد",
-          "team_en": "Leeds United",
-          "p": 16,
+          "team": "أستون فيلا",
+          "team_en": "Aston Villa",
+          "p": 17,
           "w": 7,
-          "d": 6,
+          "d": 7,
           "l": 3,
-          "gf": 22,
-          "ga": 12,
-          "gd": 10,
-          "pts": 27
+          "gf": 31,
+          "ga": 23,
+          "gd": 8,
+          "pts": 28
         },
         {
           "pos": 6,
+          "team": "ليدز يونايتد",
+          "team_en": "Leeds United",
+          "p": 17,
+          "w": 7,
+          "d": 6,
+          "l": 4,
+          "gf": 22,
+          "ga": 14,
+          "gd": 8,
+          "pts": 27
+        },
+        {
+          "pos": 7,
           "team": "برينتفورد",
           "team_en": "Brentford",
-          "p": 16,
+          "p": 17,
           "w": 6,
-          "d": 7,
+          "d": 8,
           "l": 3,
           "gf": 29,
           "ga": 17,
           "gd": 12,
-          "pts": 25
-        },
-        {
-          "pos": 7,
-          "team": "أستون فيلا",
-          "team_en": "Aston Villa",
-          "p": 16,
-          "w": 6,
-          "d": 7,
-          "l": 3,
-          "gf": 29,
-          "ga": 23,
-          "gd": 6,
-          "pts": 25
+          "pts": 26
         },
         {
           "pos": 8,
-          "team": "نيوكاسل يونايتد",
-          "team_en": "Newcastle United",
-          "p": 16,
-          "w": 7,
-          "d": 4,
-          "l": 5,
-          "gf": 25,
-          "ga": 21,
-          "gd": 4,
+          "team": "هال سيتي",
+          "team_en": "Hull City",
+          "p": 17,
+          "w": 6,
+          "d": 7,
+          "l": 4,
+          "gf": 23,
+          "ga": 17,
+          "gd": 6,
           "pts": 25
         },
         {
           "pos": 9,
-          "team": "هال سيتي",
-          "team_en": "Hull City",
-          "p": 16,
-          "w": 6,
-          "d": 6,
-          "l": 4,
-          "gf": 22,
-          "ga": 16,
-          "gd": 6,
-          "pts": 24
+          "team": "نيوكاسل يونايتد",
+          "team_en": "Newcastle United",
+          "p": 17,
+          "w": 7,
+          "d": 4,
+          "l": 6,
+          "gf": 26,
+          "ga": 23,
+          "gd": 3,
+          "pts": 25
         },
         {
           "pos": 10,
@@ -143,29 +143,29 @@
         },
         {
           "pos": 11,
-          "team": "بورنموث",
-          "team_en": "Bournemouth",
-          "p": 16,
+          "team": "توتنهام",
+          "team_en": "Tottenham Hotspur",
+          "p": 17,
           "w": 6,
           "d": 5,
-          "l": 5,
-          "gf": 22,
-          "ga": 22,
-          "gd": 0,
+          "l": 6,
+          "gf": 18,
+          "ga": 17,
+          "gd": 1,
           "pts": 23
         },
         {
           "pos": 12,
-          "team": "توتنهام",
-          "team_en": "Tottenham Hotspur",
-          "p": 16,
-          "w": 5,
+          "team": "بورنموث",
+          "team_en": "Bournemouth",
+          "p": 17,
+          "w": 6,
           "d": 5,
           "l": 6,
-          "gf": 17,
-          "ga": 17,
-          "gd": 0,
-          "pts": 20
+          "gf": 22,
+          "ga": 23,
+          "gd": -1,
+          "pts": 23
         },
         {
           "pos": 13,
@@ -184,17 +184,30 @@
           "pos": 14,
           "team": "إيفرتون",
           "team_en": "Everton",
-          "p": 16,
+          "p": 17,
           "w": 4,
           "d": 6,
-          "l": 6,
+          "l": 7,
           "gf": 18,
-          "ga": 23,
-          "gd": -5,
+          "ga": 25,
+          "gd": -7,
           "pts": 18
         },
         {
           "pos": 15,
+          "team": "سندرلاند",
+          "team_en": "Sunderland",
+          "p": 17,
+          "w": 4,
+          "d": 5,
+          "l": 8,
+          "gf": 16,
+          "ga": 25,
+          "gd": -9,
+          "pts": 17
+        },
+        {
+          "pos": 16,
           "team": "كوفنتري سيتي",
           "team_en": "Coventry City",
           "p": 16,
@@ -207,33 +220,33 @@
           "pts": 16
         },
         {
-          "pos": 16,
-          "team": "سندرلاند",
-          "team_en": "Sunderland",
-          "p": 16,
-          "w": 3,
-          "d": 5,
-          "l": 8,
-          "gf": 14,
-          "ga": 25,
-          "gd": -11,
-          "pts": 14
-        },
-        {
           "pos": 17,
           "team": "فولهام",
           "team_en": "Fulham",
-          "p": 16,
+          "p": 17,
           "w": 2,
           "d": 7,
-          "l": 7,
+          "l": 8,
           "gf": 15,
-          "ga": 23,
-          "gd": -8,
+          "ga": 27,
+          "gd": -12,
           "pts": 13
         },
         {
           "pos": 18,
+          "team": "إيبسويتش تاون",
+          "team_en": "Ipswich Town",
+          "p": 17,
+          "w": 3,
+          "d": 4,
+          "l": 10,
+          "gf": 18,
+          "ga": 35,
+          "gd": -17,
+          "pts": 13
+        },
+        {
+          "pos": 19,
           "team": "كريستال بالاس",
           "team_en": "Crystal Palace",
           "p": 16,
@@ -243,19 +256,6 @@
           "gf": 22,
           "ga": 38,
           "gd": -16,
-          "pts": 12
-        },
-        {
-          "pos": 19,
-          "team": "إيبسويتش تاون",
-          "team_en": "Ipswich Town",
-          "p": 16,
-          "w": 3,
-          "d": 3,
-          "l": 10,
-          "gf": 18,
-          "ga": 35,
-          "gd": -17,
           "pts": 12
         },
         {
@@ -278,20 +278,20 @@
           "player_en": "Erling Haaland",
           "team": "مانشستر سيتي",
           "team_en": "Manchester City",
-          "goals": 15
-        },
-        {
-          "player": "Dominic Calvert-Lewin",
-          "player_en": "Dominic Calvert-Lewin",
-          "team": "ليدز يونايتد",
-          "team_en": "Leeds United",
-          "goals": 9
+          "goals": 16
         },
         {
           "player": "نيكولاس جاكسون",
           "player_en": "Nicolas Jackson",
           "team": "أستون فيلا",
           "team_en": "Aston Villa",
+          "goals": 10
+        },
+        {
+          "player": "Dominic Calvert-Lewin",
+          "player_en": "Dominic Calvert-Lewin",
+          "team": "ليدز يونايتد",
+          "team_en": "Leeds United",
           "goals": 9
         },
         {
@@ -316,17 +316,17 @@
           "goals": 7
         },
         {
-          "player": "برونو فيرنانديز",
-          "player_en": "Bruno Fernandes",
-          "team": "مانشستر يونايتد",
-          "team_en": "Manchester United",
-          "goals": 7
-        },
-        {
           "player": "ألكسندر إيزاك",
           "player_en": "Alexander Isak",
           "team": "ليفربول",
           "team_en": "Liverpool",
+          "goals": 7
+        },
+        {
+          "player": "برونو فيرنانديز",
+          "player_en": "Bruno Fernandes",
+          "team": "مانشستر يونايتد",
+          "team_en": "Manchester United",
           "goals": 7
         },
         {
@@ -337,14 +337,14 @@
           "goals": 7
         },
         {
-          "player": "مورغان روجرز",
-          "player_en": "Morgan Rogers",
-          "team": "تشيلسي",
-          "team_en": "Chelsea",
+          "player": "باسكال غروس",
+          "player_en": "Pascal Gross",
+          "team": "برايتون",
+          "team_en": "Brighton & Hove Albion",
           "goals": 6
         }
       ],
-      "meta": "جدول ترتيب الدوري الإنجليزي الممتاز 2026-27: آرسنال في الصدارة بـ37 نقطة، مانشستر سيتي 31، برايتون 30 — إيرلينغ هالاند هداف الدوري بـ15 أهداف، مباريات الجولة 17 — 26–30 دجنبر 2026 والنتائج."
+      "meta": "جدول ترتيب الدوري الإنجليزي الممتاز 2026-27: آرسنال في الصدارة بـ37 نقطة، مانشستر سيتي 34، برايتون 33 — إيرلينغ هالاند هداف الدوري بـ16 أهداف، مباريات الجولة 18 — 27–30 دجنبر 2026 والنتائج."
     },
     {
       "id": "la-liga",
@@ -354,7 +354,7 @@
       "season": "2026-27",
       "round": "الجولة 18",
       "next_round": "الجولة 19 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الأحد 27 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -699,7 +699,7 @@
       "season": "2026-27",
       "round": "الجولة 16",
       "next_round": "الجولة 17 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الأحد 27 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1044,7 +1044,7 @@
       "season": "2026-27",
       "round": "الجولة 14",
       "next_round": "الجولة 15 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الأحد 27 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1363,7 +1363,7 @@
       "season": "2026-27",
       "round": "الجولة 14",
       "next_round": "الجولة 15 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الأحد 27 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1970,5 +1970,5 @@
       "meta": "جدول ترتيب البطولة الاحترافية المغربية 2026-27: الكوكب المراكشي متصدر بـ16 نقطة، النادي المكناسي 14، الوداد الرياضي 14 — عماد رياحي هداف البطولة بـ6 أهداف، مباريات الجولة 8 — الاستئناف الجمعة 27 نونبر 2026 (قرار LNFP)؛ مباريات الأندية الإفريقية مؤجلة أكثر والنتائج."
     }
   ],
-  "note": "الجداول الكاملة موثقة لكل دوري (آخر تحقق السبت 26 دجنبر 2026). المصدر: ESPN + FRMF.ma للبطولة."
+  "note": "الجداول الكاملة موثقة لكل دوري (آخر تحقق الأحد 27 دجنبر 2026). المصدر: ESPN + FRMF.ma للبطولة."
 }

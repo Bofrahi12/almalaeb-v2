@@ -1,6 +1,6 @@
-/* الملعب V2 — بيانات احتياطية موثقة (السبت 26 دجنبر 2026)، تُستخدم فقط إذا تعذّر تحميل data/*.json */
+/* الملعب V2 — بيانات احتياطية موثقة (الأحد 27 دجنبر 2026)، تُستخدم فقط إذا تعذّر تحميل data/*.json */
 const FALLBACK = {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "leagues": [
     {
       "id": "premier-league",
@@ -8,9 +8,9 @@ const FALLBACK = {
       "short": "البريميرليغ",
       "country": "إنجلترا",
       "season": "2026-27",
-      "round": "الجولة 16",
-      "next_round": "الجولة 17 — 26–30 دجنبر 2026",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
+      "round": "الجولة 17",
+      "next_round": "الجولة 18 — 27–30 دجنبر 2026",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الأحد 27 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -27,98 +27,98 @@ const FALLBACK = {
         {
           "pos": 2,
           "team": "مانشستر سيتي",
-          "p": 16,
-          "w": 9,
+          "p": 17,
+          "w": 10,
           "d": 4,
           "l": 3,
-          "gf": 32,
-          "ga": 21,
-          "gd": 11,
-          "pts": 31
+          "gf": 34,
+          "ga": 22,
+          "gd": 12,
+          "pts": 34
         },
         {
           "pos": 3,
           "team": "برايتون",
-          "p": 16,
-          "w": 9,
+          "p": 17,
+          "w": 10,
           "d": 3,
           "l": 4,
-          "gf": 32,
+          "gf": 36,
           "ga": 11,
-          "gd": 21,
-          "pts": 30
+          "gd": 25,
+          "pts": 33
         },
         {
           "pos": 4,
           "team": "ليفربول",
-          "p": 16,
+          "p": 17,
           "w": 8,
-          "d": 5,
+          "d": 6,
           "l": 3,
-          "gf": 23,
-          "ga": 16,
+          "gf": 24,
+          "ga": 17,
           "gd": 7,
-          "pts": 29
+          "pts": 30
         },
         {
           "pos": 5,
-          "team": "ليدز يونايتد",
-          "p": 16,
+          "team": "أستون فيلا",
+          "p": 17,
           "w": 7,
-          "d": 6,
+          "d": 7,
           "l": 3,
-          "gf": 22,
-          "ga": 12,
-          "gd": 10,
-          "pts": 27
+          "gf": 31,
+          "ga": 23,
+          "gd": 8,
+          "pts": 28
         },
         {
           "pos": 6,
+          "team": "ليدز يونايتد",
+          "p": 17,
+          "w": 7,
+          "d": 6,
+          "l": 4,
+          "gf": 22,
+          "ga": 14,
+          "gd": 8,
+          "pts": 27
+        },
+        {
+          "pos": 7,
           "team": "برينتفورد",
-          "p": 16,
+          "p": 17,
           "w": 6,
-          "d": 7,
+          "d": 8,
           "l": 3,
           "gf": 29,
           "ga": 17,
           "gd": 12,
-          "pts": 25
-        },
-        {
-          "pos": 7,
-          "team": "أستون فيلا",
-          "p": 16,
-          "w": 6,
-          "d": 7,
-          "l": 3,
-          "gf": 29,
-          "ga": 23,
-          "gd": 6,
-          "pts": 25
+          "pts": 26
         },
         {
           "pos": 8,
-          "team": "نيوكاسل يونايتد",
-          "p": 16,
-          "w": 7,
-          "d": 4,
-          "l": 5,
-          "gf": 25,
-          "ga": 21,
-          "gd": 4,
+          "team": "هال سيتي",
+          "p": 17,
+          "w": 6,
+          "d": 7,
+          "l": 4,
+          "gf": 23,
+          "ga": 17,
+          "gd": 6,
           "pts": 25
         },
         {
           "pos": 9,
-          "team": "هال سيتي",
-          "p": 16,
-          "w": 6,
-          "d": 6,
-          "l": 4,
-          "gf": 22,
-          "ga": 16,
-          "gd": 6,
-          "pts": 24
+          "team": "نيوكاسل يونايتد",
+          "p": 17,
+          "w": 7,
+          "d": 4,
+          "l": 6,
+          "gf": 26,
+          "ga": 23,
+          "gd": 3,
+          "pts": 25
         },
         {
           "pos": 10,
@@ -134,27 +134,27 @@ const FALLBACK = {
         },
         {
           "pos": 11,
-          "team": "بورنموث",
-          "p": 16,
+          "team": "توتنهام",
+          "p": 17,
           "w": 6,
           "d": 5,
-          "l": 5,
-          "gf": 22,
-          "ga": 22,
-          "gd": 0,
+          "l": 6,
+          "gf": 18,
+          "ga": 17,
+          "gd": 1,
           "pts": 23
         },
         {
           "pos": 12,
-          "team": "توتنهام",
-          "p": 16,
-          "w": 5,
+          "team": "بورنموث",
+          "p": 17,
+          "w": 6,
           "d": 5,
           "l": 6,
-          "gf": 17,
-          "ga": 17,
-          "gd": 0,
-          "pts": 20
+          "gf": 22,
+          "ga": 23,
+          "gd": -1,
+          "pts": 23
         },
         {
           "pos": 13,
@@ -171,17 +171,29 @@ const FALLBACK = {
         {
           "pos": 14,
           "team": "إيفرتون",
-          "p": 16,
+          "p": 17,
           "w": 4,
           "d": 6,
-          "l": 6,
+          "l": 7,
           "gf": 18,
-          "ga": 23,
-          "gd": -5,
+          "ga": 25,
+          "gd": -7,
           "pts": 18
         },
         {
           "pos": 15,
+          "team": "سندرلاند",
+          "p": 17,
+          "w": 4,
+          "d": 5,
+          "l": 8,
+          "gf": 16,
+          "ga": 25,
+          "gd": -9,
+          "pts": 17
+        },
+        {
+          "pos": 16,
           "team": "كوفنتري سيتي",
           "p": 16,
           "w": 5,
@@ -193,31 +205,31 @@ const FALLBACK = {
           "pts": 16
         },
         {
-          "pos": 16,
-          "team": "سندرلاند",
-          "p": 16,
-          "w": 3,
-          "d": 5,
-          "l": 8,
-          "gf": 14,
-          "ga": 25,
-          "gd": -11,
-          "pts": 14
-        },
-        {
           "pos": 17,
           "team": "فولهام",
-          "p": 16,
+          "p": 17,
           "w": 2,
           "d": 7,
-          "l": 7,
+          "l": 8,
           "gf": 15,
-          "ga": 23,
-          "gd": -8,
+          "ga": 27,
+          "gd": -12,
           "pts": 13
         },
         {
           "pos": 18,
+          "team": "إيبسويتش تاون",
+          "p": 17,
+          "w": 3,
+          "d": 4,
+          "l": 10,
+          "gf": 18,
+          "ga": 35,
+          "gd": -17,
+          "pts": 13
+        },
+        {
+          "pos": 19,
           "team": "كريستال بالاس",
           "p": 16,
           "w": 3,
@@ -226,18 +238,6 @@ const FALLBACK = {
           "gf": 22,
           "ga": 38,
           "gd": -16,
-          "pts": 12
-        },
-        {
-          "pos": 19,
-          "team": "إيبسويتش تاون",
-          "p": 16,
-          "w": 3,
-          "d": 3,
-          "l": 10,
-          "gf": 18,
-          "ga": 35,
-          "gd": -17,
           "pts": 12
         },
         {
@@ -257,16 +257,16 @@ const FALLBACK = {
         {
           "player": "إيرلينغ هالاند",
           "team": "مانشستر سيتي",
-          "goals": 15
-        },
-        {
-          "player": "Dominic Calvert-Lewin",
-          "team": "ليدز يونايتد",
-          "goals": 9
+          "goals": 16
         },
         {
           "player": "نيكولاس جاكسون",
           "team": "أستون فيلا",
+          "goals": 10
+        },
+        {
+          "player": "Dominic Calvert-Lewin",
+          "team": "ليدز يونايتد",
           "goals": 9
         },
         {
@@ -285,13 +285,13 @@ const FALLBACK = {
           "goals": 7
         },
         {
-          "player": "برونو فيرنانديز",
-          "team": "مانشستر يونايتد",
+          "player": "ألكسندر إيزاك",
+          "team": "ليفربول",
           "goals": 7
         },
         {
-          "player": "ألكسندر إيزاك",
-          "team": "ليفربول",
+          "player": "برونو فيرنانديز",
+          "team": "مانشستر يونايتد",
           "goals": 7
         },
         {
@@ -300,12 +300,12 @@ const FALLBACK = {
           "goals": 7
         },
         {
-          "player": "مورغان روجرز",
-          "team": "تشيلسي",
+          "player": "باسكال غروس",
+          "team": "برايتون",
           "goals": 6
         }
       ],
-      "meta": "جدول ترتيب الدوري الإنجليزي الممتاز 2026-27: آرسنال في الصدارة بـ37 نقطة، مانشستر سيتي 31، برايتون 30 — إيرلينغ هالاند هداف الدوري بـ15 أهداف، مباريات الجولة 17 — 26–30 دجنبر 2026 والنتائج."
+      "meta": "جدول ترتيب الدوري الإنجليزي الممتاز 2026-27: آرسنال في الصدارة بـ37 نقطة، مانشستر سيتي 34، برايتون 33 — إيرلينغ هالاند هداف الدوري بـ16 أهداف، مباريات الجولة 18 — 27–30 دجنبر 2026 والنتائج."
     },
     {
       "id": "la-liga",
@@ -315,7 +315,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "الجولة 18",
       "next_round": "الجولة 19 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الأحد 27 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -620,7 +620,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "الجولة 16",
       "next_round": "الجولة 17 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الأحد 27 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -925,7 +925,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "الجولة 14",
       "next_round": "الجولة 15 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الأحد 27 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1206,7 +1206,7 @@ const FALLBACK = {
       "season": "2026-27",
       "round": "الجولة 14",
       "next_round": "الجولة 15 — التاريخ قيد التأكيد",
-      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — السبت 26 دجنبر 2026 — الهدافون: ESPN",
+      "source": "ESPN (site.api.espn.com + sports.core.api.espn.com) — الأحد 27 دجنبر 2026 — الهدافون: ESPN",
       "table": [
         {
           "pos": 1,
@@ -1743,99 +1743,6 @@ const FALLBACK = {
     "live": [],
     "today": [
       {
-        "id": "aston-villa-leeds-united-2026-12-26",
-        "home": "أستون فيلا",
-        "away": "ليدز يونايتد",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "فيلا بارك، برمنغهام",
-        "channel": "beIN Sports",
-        "time": "13:30",
-        "status": "scheduled"
-      },
-      {
-        "id": "everton-sunderland-2026-12-26",
-        "home": "إيفرتون",
-        "away": "سندرلاند",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "ملعب هيل ديكنسون، ليفربول",
-        "channel": "beIN Sports",
-        "time": "16:00",
-        "status": "scheduled"
-      },
-      {
-        "id": "fulham-brighton-2026-12-26",
-        "home": "فولهام",
-        "away": "برايتون",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "كرافن كوتاج، لندن",
-        "channel": "beIN Sports",
-        "time": "16:00",
-        "status": "scheduled"
-      },
-      {
-        "id": "ipswich-town-brentford-2026-12-26",
-        "home": "إيبسويتش تاون",
-        "away": "برينتفورد",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "بورتمان رود، إيبسويتش",
-        "channel": "beIN Sports",
-        "time": "16:00",
-        "status": "scheduled"
-      },
-      {
-        "id": "tottenham-hotspur-bournemouth-2026-12-26",
-        "home": "توتنهام",
-        "away": "بورنموث",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "ملعب توتنهام هوتسبير، لندن",
-        "channel": "beIN Sports",
-        "time": "16:00",
-        "status": "scheduled"
-      },
-      {
-        "id": "hull-city-liverpool-2026-12-26",
-        "home": "هال سيتي",
-        "away": "ليفربول",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "ملعب MKM، هال",
-        "channel": "beIN Sports",
-        "time": "18:30",
-        "status": "scheduled"
-      },
-      {
-        "id": "newcastle-united-manchester-city-2026-12-26",
-        "home": "نيوكاسل يونايتد",
-        "away": "مانشستر سيتي",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "سانت جيمس بارك، نيوكاسل",
-        "channel": "beIN Sports",
-        "time": "21:00",
-        "status": "scheduled"
-      }
-    ],
-    "tomorrow": [
-      {
         "id": "coventry-city-chelsea-2026-12-27",
         "home": "كوفنتري سيتي",
         "away": "تشيلسي",
@@ -1875,6 +1782,7 @@ const FALLBACK = {
         "status": "scheduled"
       }
     ],
+    "tomorrow": [],
     "upcoming": [
       {
         "id": "codm-rcaz-2026-11-27",
@@ -1979,97 +1887,6 @@ const FALLBACK = {
         "source": "LNFP عبر h24info.ma (9 نونبر 2026) — مؤجلة بسبب المشاركات الإفريقية (CAF 27–29 نونبر)",
         "venue": "قيد التأكيد",
         "channel": "Arryadia TNT"
-      },
-      {
-        "id": "aston-villa-leeds-united-2026-12-26",
-        "home": "أستون فيلا",
-        "away": "ليدز يونايتد",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "فيلا بارك، برمنغهام",
-        "channel": "beIN Sports",
-        "time": "13:30",
-        "status": "scheduled"
-      },
-      {
-        "id": "everton-sunderland-2026-12-26",
-        "home": "إيفرتون",
-        "away": "سندرلاند",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "ملعب هيل ديكنسون، ليفربول",
-        "channel": "beIN Sports",
-        "time": "16:00",
-        "status": "scheduled"
-      },
-      {
-        "id": "fulham-brighton-2026-12-26",
-        "home": "فولهام",
-        "away": "برايتون",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "كرافن كوتاج، لندن",
-        "channel": "beIN Sports",
-        "time": "16:00",
-        "status": "scheduled"
-      },
-      {
-        "id": "ipswich-town-brentford-2026-12-26",
-        "home": "إيبسويتش تاون",
-        "away": "برينتفورد",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "بورتمان رود، إيبسويتش",
-        "channel": "beIN Sports",
-        "time": "16:00",
-        "status": "scheduled"
-      },
-      {
-        "id": "tottenham-hotspur-bournemouth-2026-12-26",
-        "home": "توتنهام",
-        "away": "بورنموث",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "ملعب توتنهام هوتسبير، لندن",
-        "channel": "beIN Sports",
-        "time": "16:00",
-        "status": "scheduled"
-      },
-      {
-        "id": "hull-city-liverpool-2026-12-26",
-        "home": "هال سيتي",
-        "away": "ليفربول",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "ملعب MKM، هال",
-        "channel": "beIN Sports",
-        "time": "18:30",
-        "status": "scheduled"
-      },
-      {
-        "id": "newcastle-united-manchester-city-2026-12-26",
-        "home": "نيوكاسل يونايتد",
-        "away": "مانشستر سيتي",
-        "league": "premier-league",
-        "league_name": "الدوري الإنجليزي الممتاز",
-        "date": "2026-12-26",
-        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
-        "venue": "سانت جيمس بارك، نيوكاسل",
-        "channel": "beIN Sports",
-        "time": "21:00",
-        "status": "scheduled"
       },
       {
         "id": "coventry-city-chelsea-2026-12-27",
@@ -2242,6 +2059,277 @@ const FALLBACK = {
       }
     ],
     "results": [
+      {
+        "id": "aston-villa-leeds-united-2026-12-26",
+        "home": "أستون فيلا",
+        "away": "ليدز يونايتد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "فيلا بارك، برمنغهام",
+        "channel": "beIN Sports",
+        "home_goals": 2,
+        "away_goals": 0,
+        "status": "finished",
+        "stats": {
+          "possession_home": 58,
+          "shots_home": 19,
+          "shots_on_target_home": 6,
+          "corners_home": 5,
+          "possession_away": 41,
+          "shots_away": 9,
+          "shots_on_target_away": 4,
+          "corners_away": 5,
+          "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026"
+        },
+        "events": [
+          {
+            "minute": "16",
+            "team": "أستون فيلا",
+            "player": "نيكولاس جاكسون",
+            "type": "هدف"
+          },
+          {
+            "minute": "28",
+            "team": "أستون فيلا",
+            "player": "Ilia Gruev",
+            "type": "هدف"
+          }
+        ]
+      },
+      {
+        "id": "everton-sunderland-2026-12-26",
+        "home": "إيفرتون",
+        "away": "سندرلاند",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "ملعب هيل ديكنسون، ليفربول",
+        "channel": "beIN Sports",
+        "home_goals": 0,
+        "away_goals": 2,
+        "status": "finished",
+        "stats": {
+          "possession_home": 62,
+          "shots_home": 18,
+          "shots_on_target_home": 2,
+          "corners_home": 11,
+          "possession_away": 37,
+          "shots_away": 11,
+          "shots_on_target_away": 5,
+          "corners_away": 4,
+          "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026"
+        },
+        "events": [
+          {
+            "minute": "41",
+            "team": "سندرلاند",
+            "player": "Nilson Angulo",
+            "type": "هدف"
+          },
+          {
+            "minute": "70",
+            "team": "سندرلاند",
+            "player": "Noah Sadiki",
+            "type": "هدف"
+          }
+        ]
+      },
+      {
+        "id": "fulham-brighton-2026-12-26",
+        "home": "فولهام",
+        "away": "برايتون",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "كرافن كوتاج، لندن",
+        "channel": "beIN Sports",
+        "home_goals": 0,
+        "away_goals": 4,
+        "status": "finished",
+        "stats": {
+          "possession_home": 49,
+          "shots_home": 4,
+          "shots_on_target_home": 3,
+          "corners_home": 4,
+          "possession_away": 50,
+          "shots_away": 21,
+          "shots_on_target_away": 8,
+          "corners_away": 11,
+          "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026"
+        },
+        "events": [
+          {
+            "minute": "6",
+            "team": "برايتون",
+            "player": "Jack Hinshelwood",
+            "type": "هدف"
+          },
+          {
+            "minute": "50",
+            "team": "برايتون",
+            "player": "Jack Hinshelwood",
+            "type": "هدف"
+          },
+          {
+            "minute": "57",
+            "team": "برايتون",
+            "player": "Charalambos Kostoulas",
+            "type": "هدف"
+          },
+          {
+            "minute": "90",
+            "team": "برايتون",
+            "player": "Yasin Ayari",
+            "type": "هدف"
+          }
+        ]
+      },
+      {
+        "id": "ipswich-town-brentford-2026-12-26",
+        "home": "إيبسويتش تاون",
+        "away": "برينتفورد",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "بورتمان رود، إيبسويتش",
+        "channel": "beIN Sports",
+        "home_goals": 0,
+        "away_goals": 0,
+        "status": "finished",
+        "stats": {
+          "possession_home": 40,
+          "shots_home": 11,
+          "shots_on_target_home": 1,
+          "corners_home": 2,
+          "possession_away": 59,
+          "shots_away": 13,
+          "shots_on_target_away": 1,
+          "corners_away": 3,
+          "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026"
+        }
+      },
+      {
+        "id": "tottenham-hotspur-bournemouth-2026-12-26",
+        "home": "توتنهام",
+        "away": "بورنموث",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "ملعب توتنهام هوتسبير، لندن",
+        "channel": "beIN Sports",
+        "home_goals": 1,
+        "away_goals": 0,
+        "status": "finished",
+        "stats": {
+          "possession_home": 48,
+          "shots_home": 14,
+          "shots_on_target_home": 4,
+          "corners_home": 5,
+          "possession_away": 51,
+          "shots_away": 11,
+          "shots_on_target_away": 3,
+          "corners_away": 4,
+          "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026"
+        },
+        "events": [
+          {
+            "minute": "12",
+            "team": "توتنهام",
+            "player": "James Maddison",
+            "type": "هدف"
+          }
+        ]
+      },
+      {
+        "id": "hull-city-liverpool-2026-12-26",
+        "home": "هال سيتي",
+        "away": "ليفربول",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "ملعب MKM، هال",
+        "channel": "beIN Sports",
+        "home_goals": 1,
+        "away_goals": 1,
+        "status": "finished",
+        "stats": {
+          "possession_home": 31,
+          "shots_home": 11,
+          "shots_on_target_home": 3,
+          "corners_home": 2,
+          "possession_away": 68,
+          "shots_away": 21,
+          "shots_on_target_away": 7,
+          "corners_away": 8,
+          "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026"
+        },
+        "events": [
+          {
+            "minute": "45+1",
+            "team": "ليفربول",
+            "player": "أليكسيس ماك أليستر",
+            "type": "هدف"
+          },
+          {
+            "minute": "60",
+            "team": "هال سيتي",
+            "player": "John Egan",
+            "type": "هدف"
+          }
+        ]
+      },
+      {
+        "id": "newcastle-united-manchester-city-2026-12-26",
+        "home": "نيوكاسل يونايتد",
+        "away": "مانشستر سيتي",
+        "league": "premier-league",
+        "league_name": "الدوري الإنجليزي الممتاز",
+        "date": "2026-12-26",
+        "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026",
+        "venue": "سانت جيمس بارك، نيوكاسل",
+        "channel": "beIN Sports",
+        "home_goals": 1,
+        "away_goals": 2,
+        "status": "finished",
+        "stats": {
+          "possession_home": 50,
+          "shots_home": 12,
+          "shots_on_target_home": 5,
+          "corners_home": 6,
+          "possession_away": 49,
+          "shots_away": 12,
+          "shots_on_target_away": 6,
+          "corners_away": 4,
+          "source": "ESPN (site.api.espn.com) — 26 دجنبر 2026"
+        },
+        "events": [
+          {
+            "minute": "17",
+            "team": "مانشستر سيتي",
+            "player": "إيرلينغ هالاند",
+            "type": "هدف"
+          },
+          {
+            "minute": "41",
+            "team": "نيوكاسل يونايتد",
+            "player": "جاكوب مورفي",
+            "type": "هدف"
+          },
+          {
+            "minute": "44",
+            "team": "مانشستر سيتي",
+            "player": "Jérémy Doku",
+            "type": "هدف"
+          }
+        ]
+      },
       {
         "id": "chelsea-aston-villa-2026-12-21",
         "home": "تشيلسي",
@@ -4749,333 +4837,6 @@ const FALLBACK = {
             "minute": "73",
             "team": "لاتسيو",
             "player": "Mattia Zaccagni",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "inter-milan-torino-2026-12-13",
-        "home": "إنتر ميلان",
-        "away": "تورينو",
-        "league": "serie-a",
-        "league_name": "الدوري الإيطالي",
-        "date": "2026-12-13",
-        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
-        "venue": "سان سيرو، ميلانو",
-        "channel": "beIN Sports",
-        "home_goals": 3,
-        "away_goals": 3,
-        "status": "finished",
-        "stats": {
-          "possession_home": 66,
-          "shots_home": 24,
-          "shots_on_target_home": 7,
-          "corners_home": 9,
-          "possession_away": 33,
-          "shots_away": 12,
-          "shots_on_target_away": 5,
-          "corners_away": 6,
-          "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "8",
-            "team": "تورينو",
-            "player": "Ché Adams",
-            "type": "هدف"
-          },
-          {
-            "minute": "14",
-            "team": "إنتر ميلان",
-            "player": "Nicolò Barella",
-            "type": "هدف"
-          },
-          {
-            "minute": "29",
-            "team": "تورينو",
-            "player": "Rolando Mandragora",
-            "type": "هدف"
-          },
-          {
-            "minute": "50",
-            "team": "إنتر ميلان",
-            "player": "Lautaro Martínez",
-            "type": "هدف"
-          },
-          {
-            "minute": "60",
-            "team": "تورينو",
-            "player": "Giovanni Simeone",
-            "type": "هدف"
-          },
-          {
-            "minute": "89",
-            "team": "إنتر ميلان",
-            "player": "Lautaro Martínez",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "parma-fiorentina-2026-12-13",
-        "home": "بارما",
-        "away": "فيورنتينا",
-        "league": "serie-a",
-        "league_name": "الدوري الإيطالي",
-        "date": "2026-12-13",
-        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
-        "venue": "ملعب إنيو تارديني، بارما",
-        "channel": "beIN Sports",
-        "home_goals": 1,
-        "away_goals": 0,
-        "status": "finished",
-        "stats": {
-          "possession_home": 44,
-          "shots_home": 13,
-          "shots_on_target_home": 2,
-          "corners_home": 4,
-          "possession_away": 55,
-          "shots_away": 21,
-          "shots_on_target_away": 3,
-          "corners_away": 3,
-          "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "38",
-            "team": "بارما",
-            "player": "Nesta Elphege",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "napoli-ac-milan-2026-12-13",
-        "home": "نابولي",
-        "away": "ميلان",
-        "league": "serie-a",
-        "league_name": "الدوري الإيطالي",
-        "date": "2026-12-13",
-        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
-        "venue": "ملعب دييغو أرماندو مارادونا، نابولي",
-        "channel": "beIN Sports",
-        "home_goals": 1,
-        "away_goals": 1,
-        "status": "finished",
-        "stats": {
-          "possession_home": 52,
-          "shots_home": 13,
-          "shots_on_target_home": 8,
-          "corners_home": 3,
-          "possession_away": 47,
-          "shots_away": 13,
-          "shots_on_target_away": 7,
-          "corners_away": 5,
-          "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "46",
-            "team": "ميلان",
-            "player": "كريستيان بوليسيتش",
-            "type": "هدف"
-          },
-          {
-            "minute": "52",
-            "team": "نابولي",
-            "player": "Scott McTominay",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "mainz-freiburg-2026-12-13",
-        "home": "ماينز",
-        "away": "فرايبورغ",
-        "league": "bundesliga",
-        "league_name": "الدوري الألماني",
-        "date": "2026-12-13",
-        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
-        "venue": "ملعب ميوا، ماينز",
-        "channel": "beIN Sports",
-        "home_goals": 1,
-        "away_goals": 4,
-        "status": "finished",
-        "stats": {
-          "possession_home": 44,
-          "shots_home": 11,
-          "shots_on_target_home": 6,
-          "corners_home": 6,
-          "possession_away": 55,
-          "shots_away": 13,
-          "shots_on_target_away": 9,
-          "corners_away": 3,
-          "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "1",
-            "team": "ماينز",
-            "player": "Ransford-Yeboah Königsdörffer",
-            "type": "هدف"
-          },
-          {
-            "minute": "8",
-            "team": "فرايبورغ",
-            "player": "Igor Matanovic",
-            "type": "هدف"
-          },
-          {
-            "minute": "35",
-            "team": "فرايبورغ",
-            "player": "Igor Matanovic",
-            "type": "هدف"
-          },
-          {
-            "minute": "79",
-            "team": "فرايبورغ",
-            "player": "Niklas Beste",
-            "type": "هدف"
-          },
-          {
-            "minute": "86",
-            "team": "فرايبورغ",
-            "player": "يويتو سوزوكي",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "hoffenheim-bayern-munich-2026-12-13",
-        "home": "هوفنهايم",
-        "away": "بايرن ميونيخ",
-        "league": "bundesliga",
-        "league_name": "الدوري الألماني",
-        "date": "2026-12-13",
-        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
-        "venue": "بريزيرو أرينا، سينسهايم",
-        "channel": "beIN Sports",
-        "home_goals": 3,
-        "away_goals": 1,
-        "status": "finished",
-        "stats": {
-          "possession_home": 38,
-          "shots_home": 19,
-          "shots_on_target_home": 9,
-          "corners_home": 4,
-          "possession_away": 61,
-          "shots_away": 8,
-          "shots_on_target_away": 2,
-          "corners_away": 3,
-          "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "19",
-            "team": "هوفنهايم",
-            "player": "Adam Hlozek",
-            "type": "هدف"
-          },
-          {
-            "minute": "29",
-            "team": "بايرن ميونيخ",
-            "player": "Nathaniel Brown",
-            "type": "هدف"
-          },
-          {
-            "minute": "65",
-            "team": "هوفنهايم",
-            "player": "Adam Hlozek",
-            "type": "هدف"
-          },
-          {
-            "minute": "85",
-            "team": "هوفنهايم",
-            "player": "فيسنيك أسلاني",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "werder-bremen-bayer-leverkusen-2026-12-13",
-        "home": "فيردر بريمن",
-        "away": "باير ليفركوزن",
-        "league": "bundesliga",
-        "league_name": "الدوري الألماني",
-        "date": "2026-12-13",
-        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
-        "venue": "فيزر شتاديون، بريمن",
-        "channel": "beIN Sports",
-        "home_goals": 0,
-        "away_goals": 3,
-        "status": "finished",
-        "stats": {
-          "possession_home": 39,
-          "shots_home": 10,
-          "shots_on_target_home": 3,
-          "corners_home": 3,
-          "possession_away": 60,
-          "shots_away": 18,
-          "shots_on_target_away": 5,
-          "corners_away": 6,
-          "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "26",
-            "team": "باير ليفركوزن",
-            "player": "Christian Kofane",
-            "type": "هدف"
-          },
-          {
-            "minute": "51",
-            "team": "باير ليفركوزن",
-            "player": "Afonso Moreira",
-            "type": "هدف"
-          },
-          {
-            "minute": "88",
-            "team": "باير ليفركوزن",
-            "player": "Malik Tillman",
-            "type": "هدف"
-          }
-        ]
-      },
-      {
-        "id": "lorient-lille-2026-12-13",
-        "home": "لوريان",
-        "away": "ليل",
-        "league": "ligue-1",
-        "league_name": "الدوري الفرنسي",
-        "date": "2026-12-13",
-        "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026",
-        "venue": "ملعب موستوار، لوريان",
-        "channel": "beIN Sports",
-        "home_goals": 2,
-        "away_goals": 0,
-        "status": "finished",
-        "stats": {
-          "possession_home": 53,
-          "shots_home": 34,
-          "shots_on_target_home": 10,
-          "corners_home": 8,
-          "possession_away": 46,
-          "shots_away": 7,
-          "shots_on_target_away": 2,
-          "corners_away": 1,
-          "source": "ESPN (site.api.espn.com) — 13 دجنبر 2026"
-        },
-        "events": [
-          {
-            "minute": "84",
-            "team": "لوريان",
-            "player": "Noah Mbamba",
-            "type": "هدف"
-          },
-          {
-            "minute": "90",
-            "team": "لوريان",
-            "player": "Gabin Bernardeau",
             "type": "هدف"
           }
         ]
